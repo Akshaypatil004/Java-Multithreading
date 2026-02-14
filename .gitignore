@@ -1,0 +1,17 @@
+
+# Ignore everything
+*
+
+# Allow src folder
+!src/
+!src/**
+
+# Allow README and gitignore
+!README.md
+!.gitignore
+
+# Explicitly ignore these (clarity)
+.vscode/
+bin/
+lib/
+*.class
