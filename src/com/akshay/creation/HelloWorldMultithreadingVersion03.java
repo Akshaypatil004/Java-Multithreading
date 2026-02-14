@@ -3,7 +3,7 @@
     version 03 -> by implemeting runnable interface
     run the code and observe the output 
  */
-package com.akshay.helloworld;
+package com.akshay.creation;
 
 class MyThreadRunnable implements Runnable {
 

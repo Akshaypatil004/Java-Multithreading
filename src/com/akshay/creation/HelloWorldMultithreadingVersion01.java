@@ -3,7 +3,7 @@
     version 01 -> by extending thread class
     run the code and observe the output 
  */
-package com.akshay.helloworld;
+package com.akshay.creation;
 
 class MyThread extends Thread{
 

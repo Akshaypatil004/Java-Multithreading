@@ -4,7 +4,7 @@
     version 02 -> Through Thread class ( anonymous subclass)
     run the code and observe the output 
  */
-package com.akshay.helloworld;
+package com.akshay.creation;
 
 public class HelloWorldMultithreadingVersion02 {
     public static void main(String[] args) {
